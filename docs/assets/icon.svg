@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_2" data-name="Camada 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 179.66 137.77">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#anti);
+      }
+    </style>
+    <linearGradient id="anti" x1="21.95" y1="22.95" x2="145.84" y2="153.06" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#feac24"/>
+      <stop offset="1" stop-color="#ff488e"/>
+    </linearGradient>
+  </defs>
+  <g id="Camada_3" data-name="Camada 3">
+    <g id="COMPLETO">
+      <g id="LETTER">
+        <g id="LOGO_MARCAR" data-name="LOGO MARCAR">
+          <g>
+            <polygon points="87.35 109.92 87.84 111.32 78.57 137.77 50.03 137.77 73.57 70.61 77.61 82.12 87.35 109.92"/>
+            <polygon points="179.66 137.77 151.11 137.77 140.92 108.68 131.18 80.89 114.85 34.28 106.09 59.25 91.83 18.54 98.32 0 131.38 0 179.66 137.77"/>
+            <polygon points="129.63 137.77 101.08 137.77 90.89 108.68 81.14 80.88 64.81 34.28 48.94 79.53 28.54 137.77 0 137.77 48.28 0 81.34 0 129.63 137.77"/>
+          </g>
+          <g>
+            <polygon class="cls-1" points="87.35 109.92 87.84 111.32 78.57 137.77 50.03 137.77 73.57 70.61 77.61 82.12 87.35 109.92"/>
+            <polygon class="cls-1" points="179.66 137.77 151.11 137.77 140.92 108.68 131.18 80.89 114.85 34.28 106.09 59.25 91.83 18.54 98.32 0 131.38 0 179.66 137.77"/>
+            <polygon class="cls-1" points="129.63 137.77 101.08 137.77 90.89 108.68 81.14 80.88 64.81 34.28 48.94 79.53 28.54 137.77 0 137.77 48.28 0 81.34 0 129.63 137.77"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
